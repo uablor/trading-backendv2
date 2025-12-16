@@ -1,6 +1,8 @@
 import os
 import django
 from dotenv import load_dotenv
+
+load_dotenv()
 # Set the default settings module for the 'django' program.
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Core.settings.dev')
 
